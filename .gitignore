@@ -1,0 +1,13 @@
+# Slide materi kuliah (hapus baris ini jika repo Private dan ingin dibagikan ke tim)
+materi/
+
+# File sementara Python & Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# File sistem OS
+.DS_Store
+Thumbs.db
